@@ -32,8 +32,8 @@ Assistant Professor of Biostatistics, Department of Public Health and Health Sci
 **Harvard University**  
 PhD in Biostatistics, 2023  
 AM in Biostatistics, 2020  
-Dissertation Advisors: [Tianxi Cai,](https://www.hsph.harvard.edu/tianxi-cai/) [Lorenzo Trippa](https://www.hsph.harvard.edu/lorenzo-trippa/)    
-Dissertation Committee: [Rui Duan,](https://sites.google.com/view/ruiduan/home?authuser=0) [Sebastian Schneeweiss](https://www.hsph.harvard.edu/sebastian-schneeweiss/)
+Dissertation Advisors: [Tianxi Cai,](https://hsph.harvard.edu/profile/tianxi-cai/) [Lorenzo Trippa](https://hsph.harvard.edu/profile/lorenzo-trippa/)    
+Dissertation Committee: [Rui Duan,](https://sites.google.com/view/ruiduan/home?authuser=0) [Sebastian Schneeweiss](https://ogephd.hms.harvard.edu/people/sebastian-schneeweiss)
 
 **University of Cambridge**  
 MPhil in Healthcare Operations, 2018  

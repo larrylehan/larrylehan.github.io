@@ -8,6 +8,9 @@ author_profile: true
 
 ## Videos  
 ---  
+**Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials**  
+Institute for Mathematical and Statistical Innovation (IMSI), Jun 2026 [[Video]](https://www.imsi.institute/videos/targeted-data-fusion-for-region-specific-survival-effects-in-the-amp-hiv-prevention-trials/)  
+
 **Two Frontiers in Statistical Learning: Data Fusion for Survival Analysis and Fair Conformal Prediction**  
 Fred Hutch Cancer Center, Jul 2025 [[Video]](https://fredhutch.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=85b05660-015b-4aed-aeba-b32c0130524d)  
 

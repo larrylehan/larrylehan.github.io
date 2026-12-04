@@ -12,6 +12,8 @@ Please see my [Google Scholar page](https://scholar.google.com/citations?hl=en&u
 
 ## **[2026]**
 ---
+* Liu, Y., Levis, A., Zhu, K., Yang, S., Gilbert, P., **Han, L.** (2026). Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials. [[Journal of the American Statistical Association (JASA)]](https://arxiv.org/pdf/2501.18798) [[Code]](https://github.com/yiliu1998/FuseSurv)     
+
 * Wang, Y., Levis, A., Yang, S., **Han, L.** (2026). History-Aware Conformal Prediction Sets for Censored Time-to-Event Outcomes. [[NeurIPS]](https://openreview.net/forum?id=OPFzq5afFw&noteId=OFfJ3hVBc5) [[Code]](https://github.com/wangyuyao98/HAPS)   
 
 * Rubin, J., **Han, L.,** Zee, J. (2026). Outcome Prediction Using Image Features with Conformal Quantile Regression: Application to Kidney Function. [[Health Services and Outcomes Research Methodology]](https://link.springer.com/epdf/10.1007/s10742-026-00392-x?sharing_token=o8QKIZ48ztcPtuUBB1dtcve4RwlQNchNByi7wbcMAY6RI5ue6waJed8v5bdmuuMYSVz1buf2w72-RcrlXfI1ze4soOsc8MPrFYnJ44MyijgmvbxZTkvI_wifsEzu4gnUPLE3MHJtbua6eWpHV4KSvR939KsP18r0KRkj5GrDDqk%3D) 
@@ -36,11 +38,9 @@ Cross (X)-Domain Acceleration (STAI-X)]](https://openreview.net/forum?id=aYlM08u
 
 * Gilbert, P. B., Peng, J., **Han, L.**, ... & Diaz, I. (2025). A Surrogate Endpoint Based Provisional Approval Causal Roadmap, Illustrated by Vaccine Development. [[Biostatistics]](https://academic.oup.com/biostatistics/article/26/1/kxaf018/8171438) [[Code]](https://github.com/jpspeng/gbsmssims)      
 
-* Liu, Y., Levis, A. W., Zhu, K., Yang, S., Gilbert, P. B., **Han, L.** (2025). Targeted Data Fusion for Causal Survival Analysis Under Distribution Shift. [[arXiv]](https://arxiv.org/abs/2501.18798) [[Code]](https://github.com/yiliu1998/FuseSurv)     
+* **Han, L.**, Hou, J., Cho, K., Duan, R., Cai, T. (2025). Federated Adaptive Causal Estimation (FACE) of Target Treatment Effects. [[Journal of the American Statistical Association (JASA)]](https://www.tandfonline.com/doi/full/10.1080/01621459.2025.2453249)  
 
-* **Han, L.**, Hou, J., Cho, K., Duan, R., Cai, T. (2025). Federated Adaptive Causal Estimation (FACE) of Target Treatment Effects. [[Journal of the American Statistical Association]](https://www.tandfonline.com/doi/full/10.1080/01621459.2025.2453249)  
-
-* Guo, Z., Li, X., **Han, L.**, Cai, T. (2025). Robust Inference for Federated Meta-Learning. [[Journal of the American Statistical Association]](https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2443246) [[Code]](https://github.com/celehs/RIFL)   
+* Guo, Z., Li, X., **Han, L.**, Cai, T. (2025). Robust Inference for Federated Meta-Learning. [[Journal of the American Statistical Association (JASA)]](https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2443246) [[Code]](https://github.com/celehs/RIFL)   
 
 
 
@@ -64,7 +64,7 @@ Cross (X)-Domain Acceleration (STAI-X)]](https://openreview.net/forum?id=aYlM08u
 
 ## **[2023]**
 ---
-* **Han, L.**, Shen, Z., Zubizarreta, J. (2023). Multiply Robust Federated Estimation of Targeted Average Treatment Effects. [[Advances in Neural Information Processing Systems 36 (NeurIPS)]](https://proceedings.neurips.cc/paper_files/paper/2023/hash/def4492b32f0248a0e4d92cc46bbdaad-Abstract-Conference.html)  
+* **Han, L.**, Shen, Z., Zubizarreta, J. (2023). Multiply Robust Federated Estimation of Targeted Average Treatment Effects. [[NeurIPS]](https://proceedings.neurips.cc/paper_files/paper/2023/hash/def4492b32f0248a0e4d92cc46bbdaad-Abstract-Conference.html)  
 
 
 * **Han, L.** (2023). Breaking Free from the Hazard Ratio: Embracing the Restricted Mean Survival Time in Clinical Trials. [[NEJM Evidence]](https://evidence.nejm.org/doi/abs/10.1056/EVIDe2300142)  

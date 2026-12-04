@@ -14,7 +14,7 @@ I received my PhD in [Biostatistics at Harvard University](https://www.hsph.harv
 
 
 ## News  
-Dec 2026. **[*JASA* Acceptance]** [Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials](https://arxiv.org/abs/2501.18798) led by Yi Liu, and with Alex Levis, Ke Zhu, Shu Yang, and Peter Gilbert.  
+Dec 2026. **[*JASA* Acceptance]** [Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials](https://arxiv.org/abs/2501.18798) has been accepted at JASA! Led by Yi Liu, and with Alex Levis, Ke Zhu, Shu Yang, and Peter Gilbert.  
 
 Nov 2026. **[*2 new preprints*]** (i) [Vector Incremental Treatment Effects](https://arxiv.org/pdf/2611.00417) led by Denis Agniel and Max Rubinstein, and with Marcela Horvitz-Lennon and Sharon-Lise Normand, and (ii) [Causal Effect Estimation Under Uncertain Statistical Surrogacy](https://arxiv.org/pdf/2611.26289) led by Yi Liu, and with Alex Levis and Shu Yang.  
 

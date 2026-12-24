@@ -74,7 +74,16 @@ nav>div{position:sticky;top:16px}
 #home .news ul{margin:4px 0;padding-left:20px}
 #home time{white-space:nowrap}
 nav a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid currentColor; }
-.bibliography .tools [aria-current]{color:inherit;font-weight:bold;text-decoration:none}
+.topic-index{margin:0 0 14px;padding-left:1.65em;font-size:1.13em;font-weight:bold;color:var(--link)}
+.topic-index li{margin:7px 0}
+.topic-index small{margin-left:7px;font-weight:normal;color:#5b5b5b;font-size: .8em;white-space:nowrap}
+.bibliography .tools{margin-bottom:14px}
+.bibliography section h2{font-size:1.34em;margin-top:1.25em}
+@media(max-width:540px){
+  .topic-index{font-size:1.06em}
+  .topic-index small{display:block;margin:2px 0 0}
+  .bibliography section h2{font-size:1.2em}
+}
 .jump{display:flex;flex-wrap:wrap;gap:4px 18px;margin:12px 0;font-size:.94em}
 .bibliography article{font-size:.94em;margin-bottom:14px}
 .bibliography .title{font-size:1.07em}

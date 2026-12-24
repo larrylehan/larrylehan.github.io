@@ -7,25 +7,37 @@
   {% assign groups = topics %}
 {% endif %}
 <div class="bibliography">
-<h1>Research</h1>
+{% if page.view == 'year' %}
+<h1>Publications by year</h1>
 <div class="tools">
-  <div>Publications &nbsp;
-    <a href="/publications/"{% if page.view == 'topic' %} aria-current="page"{% endif %}>by topic</a><span>/</span><a href="/publications/all/"{% if page.view == 'year' %} aria-current="page"{% endif %}>by year</a>
-  </div>
+  <a href="/publications/">← Back to Research</a>
   <a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ">Google Scholar</a>
 </div>
 <div class="jump">
-{% for group in groups %}
-  <a href="#papers-{{ group }}">{% if page.view == 'year' %}{{ group }}{% else %}{{ names[forloop.index0] | escape }}{% endif %}</a>
+{% for year in years %}
+  <a href="#papers-{{ year }}">{{ year }}</a>
 {% endfor %}
 </div>
+{% else %}
+<h1>Research</h1>
+<ol class="topic-index">
+{% for topic in topics %}
+  {% assign count = site.data.publications | where: 'topic', topic | size %}
+  <li><a href="#papers-{{ topic }}">{{ names[forloop.index0] | escape }}</a> <small>{{ count }} papers</small></li>
+{% endfor %}
+</ol>
+<div class="tools">
+  <a href="/publications/all/">View all publications by year</a>
+  <a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ">Google Scholar</a>
+</div>
+{% endif %}
 {% for group in groups %}
 <section id="papers-{{ group }}">
 {% if page.view == 'year' %}
   <h2>{{ group }}</h2>
   {% assign papers = site.data.publications | where: 'year', group %}
 {% else %}
-  <h2>{{ names[forloop.index0] | escape }}</h2>
+  <h2>{{ forloop.index }}. {{ names[forloop.index0] | escape }}</h2>
   {% case group %}
     {% when 'causal' %}<p>When can evidence from one hospital improve treatment decisions at another? I study how to combine data across trials, health systems, and populations, including settings where patient records cannot be shared.</p>
     {% when 'ml' %}<p>How reliable is a prediction for a patient who differs from those used to train a model? I work on conformal prediction, uncertainty quantification, and fairness across patient groups.</p>
@@ -45,7 +57,11 @@
     {% endif %}
   {% endfor %}
 {% endfor %}
-<a class="back" href="#research">Back to top</a>
+{% if page.view == 'year' %}
+<a class="back" href="#research">Back to top</a> · <a class="back" href="/publications/">Back to Research</a>
+{% else %}
+<a class="back" href="#research">Back to research areas</a>
+{% endif %}
 </section>
 {% endfor %}
 </div>

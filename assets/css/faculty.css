@@ -13,12 +13,11 @@ h2{font-size:1.21em;border-bottom:1px solid var(--line);padding-bottom:3px;margi
 h3{font-size:1.04em;margin-bottom:2px}
 .home>aside{float:left;width:180px;margin:0 24px 12px 0}
 img{width:100%;display:block;object-fit:cover}
-.contact{margin-top:9px;font-size:.91em;line-height:1.36}
-.contact>a{display:block;margin:6px 0 3px}
-.contact div{display:flex;gap:14px}
+.contact{margin-top:10px;font-size:15px;line-height:1.45;text-align:center}
+.contact>a{display:block;margin-bottom:4px}
+.contact div{display:flex;gap:8px;justify-content:center}
+.contact span{color:#666}
 .home h2{clear:both}
-body .contact{font-size:14px}
-body .home>aside{margin-bottom:4px}
  @media(min-width:741px){body nav>a{font-size:0}
 body nav>a:after{content:"menu";font-size:16px}
 }
@@ -46,13 +45,13 @@ nav div{display:flex;justify-content:space-between;gap:2px}
 nav div a{margin:0;font-size:clamp(12px,3.5vw,15px)}
 .home>aside{display:flex;align-items:center;gap:15px;float:none;width:100%;margin:0 0 17px}
 .home img{width:33%}
-.contact{font-size:13px;margin:0}
-.contact div{gap:9px}
+.contact{font-size:clamp(13px,3.7vw,15px);margin:0;text-align:left}
+.contact div{justify-content:flex-start;gap:6px}
 .members article{grid-template-columns:24% auto;gap:12px;align-items:start}
 .news{grid-template-columns:76px auto}
 time{font-size:14px}
 .home h1{display:none}
-.contact:before{content:'Larry Han';display:block;font-weight:bold;font-size:17px}
+
 }
 main{min-width:0;overflow-wrap:anywhere}
 details{margin:10px 0 16px}

@@ -8,8 +8,8 @@ redirect_from:
 layout: faculty
 tab: home
 ---
-<h1>Larry Han</h1><aside><img src="/images/larry-han-web.jpg" alt="Larry Han"><div class="contact">Assistant Professor of Biostatistics and Data Science<br>Brown University<br>Providence, RI
-<a href="mailto:larry_han@brown.edu">larry_han@brown.edu</a><div><a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ">Google Scholar</a><a href="https://github.com/larrylehan">GitHub</a></div></div></aside>
+<h1>Larry Han</h1><aside><img src="/images/larry-han-web.jpg" alt="Larry Han"><div class="contact">
+<a href="mailto:larry_han@brown.edu">larry_han@brown.edu</a><div><a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ">Google Scholar</a><span aria-hidden="true">·</span><a href="https://github.com/larrylehan">GitHub</a></div></div></aside>
 <div>
 <p>I am an Assistant Professor of Biostatistics and Data Science at Brown University, with a joint appointment in the <a href="https://vivo.brown.edu/display/lhan39#All">Department of Biostatistics</a> and the <a href="https://dsi.brown.edu/people/larry-han">Brown Data Science Institute</a>. I am an Affiliate Investigator in the Vaccine and Infectious Disease Division at the <a href="https://www.fredhutch.org/en.html">Fred Hutch Cancer Center</a>.</p>
 <p><a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ&amp;hl=en&amp;oi=ao">My research</a> is in causal inference and uncertainty quantification for decision-making, with a focus on real-world problems (e.g., congenital heart defects, vaccine efficacy and safety, etc.) in public health and clinical medicine. My current work spans causal machine learning, conformal inference, data integration/federated learning, and survival analysis. I am particularly interested in learning from randomized trials and observational studies when data are distributed across institutions.</p>

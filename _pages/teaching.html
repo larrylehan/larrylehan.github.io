@@ -5,11 +5,15 @@ layout: faculty
 tab: teaching
 ---
 <h1>Teaching</h1>
-{% for course in site.teaching reversed %}
-{% if course.venue contains 'Northeastern' %}{% assign institution = 'Northeastern University' %}{% else %}{% assign institution = 'Harvard University' %}{% endif %}
-{% if institution != previous %}<h2>{{ institution }}</h2>{% endif %}
-{% assign previous = institution %}
-<h3><a href="{{ course.url }}">{{ course.title | escape }}</a></h3>
-{{ course.type }}, <i>{{ course.venue }}</i>, {{ course.date | date: "%Y" }}
-<details><summary>Course description</summary>{{ course.content | markdownify }}</details>
+{% assign schools = site.data.teaching | map: 'institution' | uniq %}
+{% for school in schools %}
+<h2>{{ school | escape }}</h2>
+{% assign courses = site.data.teaching | where: 'institution', school %}
+{% for course in courses %}
+<h3>{% if course.url and course.url != empty %}<a href="{{ course.url | escape }}">{% endif %}{{ course.title | escape }}{% if course.url and course.url != empty %}</a>{% endif %}</h3>
+{{ course.role | escape }}{% if course.department %}{% if course.role %}, {% endif %}<i>{{ course.department | escape }}</i>{% endif %}{% if course.term %}{% if course.role or course.department %}, {% endif %}{{ course.term | escape }}{% endif %}
+{% if course.description and course.description != empty %}
+<details><summary>Course description</summary>{{ course.description | markdownify }}</details>
+{% endif %}
+{% endfor %}
 {% endfor %}

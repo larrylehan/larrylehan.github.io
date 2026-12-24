@@ -7,5 +7,5 @@ venue: "Harvard Statistics"
 date: 2022-12-20
 location: "Cambridge, MA"
 ---
-
-I served as a teaching fellow in Fall 2022 for this doctoral course on causal inference, taught by Professor Kosuke Imai (class size: 60).
+{% assign course = site.data.teaching | where: 'id', 'stat286' | first %}
+{{ course.description }}

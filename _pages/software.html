@@ -1,0 +1,50 @@
+---
+layout: faculty
+title: Han Lab Software
+tab: software
+permalink: /software/
+---
+<h1>Han Lab Software</h1>
+<p>R packages and replication code from our group and collaborators. Follow the repository links for documentation, examples, and attribution.</p>
+<div class="tools">
+  <div><a href="#packages">R packages</a><span>·</span><a href="#replication">Replication code</a></div>
+  <a href="https://github.com/larrylehan/larrylehan.github.io#han-lab">Han Lab on GitHub</a>
+</div>
+{% assign repos = site.data.publications | map: 'code' | compact | uniq %}
+{% assign categories = 'packages,replication' | split: ',' %}
+{% for category in categories %}
+<h2 id="{{ category }}">{% if category == 'packages' %}R packages{% else %}Replication code{% endif %}</h2>
+{% if category == 'packages' %}
+<p>For GitHub installations, first run <code>install.packages("devtools")</code> in R if needed.</p>
+{% endif %}
+{% for repo in repos %}
+  {% if repo == blank %}{% continue %}{% endif %}
+  {% assign slug = repo | remove: 'https://github.com/' %}
+  {% assign project = site.data.software[slug] %}
+  {% if project.kind == 'R package' %}
+    {% unless category == 'packages' %}{% continue %}{% endunless %}
+  {% else %}
+    {% if category == 'packages' %}{% continue %}{% endif %}
+  {% endif %}
+  {% assign fallback = slug | split: '/' | last %}
+  {% assign name = project.name | default: fallback %}
+  <article class="project">
+    <h3><a href="{{ repo | escape }}">{{ name | escape }}</a>{% if category == 'replication' and project.kind %} <small>{{ project.kind | escape }}</small>{% endif %}</h3>
+    {% if project.description %}<p>{{ project.description | escape }}</p>{% endif %}
+    <div><a href="{{ repo | escape }}">{{ slug | escape }}</a>{% if project.cran %} · <a href="{{ project.cran }}">CRAN</a>{% endif %}</div>
+    {% if category == 'packages' %}
+    <details><summary>Install in R</summary>
+      <pre><code>{% if project.cran %}install.packages("{{ name | escape }}"){% else %}devtools::install_github("{{ slug | escape }}"){% endif %}</code></pre>
+    </details>
+    {% endif %}
+    <ul>
+    {% for paper in site.data.publications %}
+      {% if paper.code == repo %}
+      <li><a href="{{ paper.paper | escape }}">{{ paper.title | escape }}</a>. <em>{{ paper.venue | escape }}</em>, {{ paper.year }}.</li>
+      {% endif %}
+    {% endfor %}
+    </ul>
+  </article>
+{% endfor %}
+<a href="#software">Back to top</a>
+{% endfor %}

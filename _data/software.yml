@@ -1,0 +1,46 @@
+# Optional descriptions for code links in publications.yml, keyed by GitHub owner/repository.
+yiliu1998/FuseSurv:
+  name: FuseSurv
+  kind: R package
+  description: Estimate survival curves for a target population using information from multiple studies.
+denisagniel/incremental:
+  name: incremental
+  kind: R package
+  description: Estimate how outcomes would change if the odds of receiving several treatments shifted together.
+yiliu1998/Coadvise:
+  name: Coadvise
+  kind: R package
+  description: Select baseline covariates and adjust for them in randomized trials.
+Gaochenyin/SurrConformalDR:
+  name: SurrConformalDR
+  kind: R package
+  description: Use surrogate outcomes to improve prediction intervals for individual treatment effects and coverage across groups.
+yiliu1998/MuSCI:
+  name: MuSCI
+  kind: R package
+  description: Construct prediction sets using data from populations that differ from the target population.
+laylaparast/CMFsurrogate:
+  name: CMFsurrogate
+  kind: R package
+  description: Combine multiple surrogate markers to better capture a treatment effect.
+  cran: https://CRAN.R-project.org/package=CMFsurrogate
+wangyuyao98/HAPS_neurips2026:
+  name: HAPS
+  kind: R and Python
+  description: Reproduce simulations and data analyses for history-aware prediction with censored outcomes.
+Gaochenyin/FACTOR:
+  name: FACTOR
+  kind: Python
+  description: Study fairness and efficiency in multivariate conformal prediction using optimal transport.
+mrubinst757/mixture-missingness:
+  name: mixture-missingness
+  kind: R
+  description: Assess how informative censoring affects bounds on causal effects.
+jpspeng/gbsmssims:
+  name: gbsmssims
+  kind: R
+  description: Simulate vaccine trials to study provisional approval based on surrogate endpoints.
+celehs/RIFL:
+  name: RIFL
+  kind: R
+  description: Reproduce federated meta-learning examples for prediction and treatment effect estimation.

@@ -17,6 +17,7 @@
   authors: Agniel, D., Rubinstein, M., Han, L., Yu, A., Finnerty, M. T., Horvitz-Lennon, M. V., & Normand, S.-L. T.
   venue: arXiv preprint
   paper: https://arxiv.org/abs/2611.00417
+  code: https://github.com/denisagniel/incremental
 
 - title: Causal Effect Estimation Under Uncertain Statistical Surrogacy
   year: 2026
@@ -31,7 +32,7 @@
   authors: Wang, Y., Levis, A., Yang, S., Han, L.
   venue: NeurIPS
   paper: https://openreview.net/forum?id=OPFzq5afFw&noteId=OFfJ3hVBc5
-  code: https://github.com/wangyuyao98/HAPS
+  code: https://github.com/wangyuyao98/HAPS_neurips2026
 
 - title: 'Outcome Prediction Using Image Features with Conformal Quantile Regression: Application to Kidney Function'
   year: 2026

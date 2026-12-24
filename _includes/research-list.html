@@ -22,8 +22,7 @@
 <h1>Research</h1>
 <ol class="topic-index">
 {% for topic in topics %}
-  {% assign count = site.data.publications | where: 'topic', topic | size %}
-  <li><a href="#papers-{{ topic }}">{{ names[forloop.index0] | escape }}</a> <small>{{ count }} papers</small></li>
+  <li><a href="#papers-{{ topic }}">{{ names[forloop.index0] | escape }}</a></li>
 {% endfor %}
 </ol>
 <div class="tools">

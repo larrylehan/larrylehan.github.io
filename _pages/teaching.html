@@ -1,12 +1,15 @@
 ---
-layout: archive
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
+layout: faculty
+tab: teaching
 ---
-
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+<h1>Teaching</h1>
+{% for course in site.teaching reversed %}
+{% if course.venue contains 'Northeastern' %}{% assign institution = 'Northeastern University' %}{% else %}{% assign institution = 'Harvard University' %}{% endif %}
+{% if institution != previous %}<h2>{{ institution }}</h2>{% endif %}
+{% assign previous = institution %}
+<h3><a href="{{ course.url }}">{{ course.title | escape }}</a></h3>
+{{ course.type }}, <i>{{ course.venue }}</i>, {{ course.date | date: "%Y" }}
+<details><summary>Course description</summary>{{ course.content | markdownify }}</details>
 {% endfor %}

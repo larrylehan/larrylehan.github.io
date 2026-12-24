@@ -1,0 +1,31 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }} · Brown University{% unless page.tab == "home" %} · Larry Han{% endunless %}</title>
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="/assets/css/faculty.css">
+<script defer src="/assets/js/faculty.js"></script>
+</head>
+<body>
+<div class="wrapper">
+<nav aria-label="Main"><a href="/">Larry Han</a><div>
+<a href="/"{% if page.tab == "home" %} aria-current="page"{% endif %}>Home</a>
+<a href="/publications/"{% if page.tab == "research" %} aria-current="page"{% endif %}>Research</a>
+<a href="/people/"{% if page.tab == "people" %} aria-current="page"{% endif %}>People</a>
+<a href="/teaching/"{% if page.tab == "teaching" %} aria-current="page"{% endif %}>Teaching</a>
+<a href="/talks/"{% if page.tab == "talks" %} aria-current="page"{% endif %}>Talks</a>
+<a href="/cv/"{% if page.tab == "cv" %} aria-current="page"{% endif %}>CV</a>
+</div></nav>
+<div>
+<main id="{{ page.tab }}" class="{{ page.tab }}">
+{{ content }}
+</main>
+<footer><span>Larry Han · Brown University</span><a href="mailto:larry_han@brown.edu">larry_han@brown.edu</a></footer>
+</div>
+</div>
+</body>
+</html>

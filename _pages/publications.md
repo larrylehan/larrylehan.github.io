@@ -1,9 +1,12 @@
 ---
-layout: archive
-title: "Research"
-permalink: /publications/
+layout: faculty
+tab: research
+title: "Publications"
+permalink: /publications/all/
 author_profile: true
 ---
+# Publications
+
 I develop statistical and machine learning methods for real-world applications in causal inference, conformal inference, data integration, federated learning, and survival analysis.
 
 Please see my [Google Scholar page](https://scholar.google.com/citations?hl=en&user=iZnTmxMAAAAJ&view_op=list_works&sortby=pubdate) for a full list of publications. Here, I highlight some of my research.  

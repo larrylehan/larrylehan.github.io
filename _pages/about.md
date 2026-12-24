@@ -2,88 +2,52 @@
 permalink: /
 title: "Larry Han"
 excerpt: "About me"
-author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
+layout: faculty
+tab: home
 ---
-
-I am an Assistant Professor of Biostatistics and Data Science at Brown University, with a joint appointment in the [Department of Biostatistics](https://vivo.brown.edu/display/lhan39#All) and the [Brown Data Science Institute](https://dsi.brown.edu/people/larry-han). I am an Affiliate Investigator in the Vaccine and Infectious Disease Division at the [Fred Hutch Cancer Center](https://www.fredhutch.org/en.html). [My research](https://scholar.google.com/citations?user=iZnTmxMAAAAJ&hl=en&oi=ao) is in causal inference and uncertainty quantification for decision-making, with a focus on real-world problems (e.g., congenital heart defects, vaccine efficacy and safety, etc.) in public health and clinical medicine. My current work spans causal machine learning, conformal inference, data integration/federated learning, and survival analysis. I am particularly interested in learning from randomized trials and observational studies when data are distributed across institutions. I am recruiting postdoctoral fellows, PhD students, and research assistants interested in these areas. If you are interested, please feel free to email me at [larry_han@brown.edu](larry_han@brown.edu).
-
-I received my PhD in [Biostatistics at Harvard University](https://www.hsph.harvard.edu/biostatistics/), advised by [Tianxi Cai](https://www.hsph.harvard.edu/profile/tianxi-cai/) and [Lorenzo Trippa](https://www.hsph.harvard.edu/profile/lorenzo-trippa/). I then completed a postdoc in [Health Care Policy at Harvard Medical School](https://hcp.hms.harvard.edu/about) with [Sharon-Lise Normand](https://hcp.hms.harvard.edu/people/sharon-lise-normand). I hold an AM in Biostatistics from Harvard, an MPhil in Healthcare Operations from the University of Cambridge (Gates Cambridge Scholar), an MA in Global Affairs from Tsinghua University (Schwarzman Scholar), and a BS in Public Health and Biostatistics from UNC-Chapel Hill (Morehead-Cain Scholar). Outside of work, I enjoy playing golf, staying up-to-date on global affairs, reading biographies, and cheering on the UNC Tar Heels.   
-
-
-## News  
-Dec 2026. **[*JASA* Acceptance]** [Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials](https://arxiv.org/abs/2501.18798) has been accepted at JASA! Led by Yi Liu, and with Alex Levis, Ke Zhu, Shu Yang, and Peter Gilbert.  
-
-Nov 2026. **[*2 new preprints*]** (i) [Vector Incremental Treatment Effects](https://arxiv.org/pdf/2611.00417) led by Denis Agniel and Max Rubinstein, and with Marcela Horvitz-Lennon and Sharon-Lise Normand, and (ii) [Causal Effect Estimation Under Uncertain Statistical Surrogacy](https://arxiv.org/pdf/2611.26289) led by Yi Liu, and with Alex Levis and Shu Yang.  
-
-Sep 2026. **[*NeurIPS 2026* Acceptance]** [History-Aware Conformal Prediction Sets for Censored Time-to-Event Outcomes](https://openreview.net/forum?id=OPFzq5afFw&noteId=OFfJ3hVBc5) has been accepted at NeurIPS! Led by Yuyao Wang, and with Alex Levis and Shu Yang.  
-
-Jul 2026. **[*HSORM* Acceptance]** [Outcome Prediction Using Image Features with Conformal Quantile Regression: Application to Kidney Function](https://link.springer.com/epdf/10.1007/s10742-026-00392-x?sharing_token=o8QKIZ48ztcPtuUBB1dtcve4RwlQNchNByi7wbcMAY6RI5ue6waJed8v5bdmuuMYSVz1buf2w72-RcrlXfI1ze4soOsc8MPrFYnJ44MyijgmvbxZTkvI_wifsEzu4gnUPLE3MHJtbua6eWpHV4KSvR939KsP18r0KRkj5GrDDqk%3D) has been accepted at HSORM (Health Services and Outcomes Research Methodology)! Led by Jeremy Rubin, and with Jarcy Zee.  
-
-Jul 2026. **[*STAI-X* Acceptance]** [FACTOR: Fairness-Aligned Conformal Transport for Optimal Regions] has been accepted at STAI-X! Joint work with Chenyin Gao.  
-  
-Mar 2026. **[*Journal of Causal Inference* Acceptance]** [Bounding Causal Effects with an Unknown Mixture of Informative and Non-informative Censoring](https://arxiv.org/pdf/2411.16902) has been accepted at JCI! Led by Max Rubinstein and Denis Agniel, and with Marcela Horvitz-Lennon and Sharon-Lise Normand.  
-  
-Jan 2026. **[*ICLR 2026* Acceptance]** [Privacy-Protected Causal Survival Analysis Under Distribution Shift](https://openreview.net/forum?id=aTxnsFFO7t&noteId=cmE8QnmGC9) has been accepted at ICLR 2026! Led by Yi Liu, and with Alex Levis, Ke Zhu, Shu Yang, and Peter Gilbert.  
-
-Dec 2025. **[PCORI Awarded]** I will be the PI on a new study, [Developing Accurate and Practical Methods To Quantify Uncertainty in Predictions Made by Artificial Intelligence Models](https://www.pcori.org/research-results/2025/developing-methods-uncertainty-predictions-artificial-intelligence-models), funded by PCORI for $1+ million, Mar 2026 - Feb 2029!  
-
-Oct 2025. **[*JRSS-A* Acceptance]** [COADVISE: Covariate Adjustment with Variable Selection in Randomized Controlled Trials](https://arxiv.org/abs/2501.08945) is accepted in *JRSS-A*! Led by Yi Liu, and with Ke Zhu and Shu Yang.  
-
-Sep 2025. **[NIH K01 Funded]** [Causal Machine Learning Methods to Study Individual Vaccine Efficacy Using Multi-Source Data](https://reporter.nih.gov/search/vhResbUI9UWt68NtmXm2Qg/project-details/11213127) is funded by the NIAID!  
-* Mentors: Peter Gilbert, Sharon-Lise Normand, Michael Hudgens, Andrea Troxel, Alex Vespignani, Lindsey Baden, Dan Barouch  
-  
-Sep 2025. **[Fall 2025 Teaching]** I am teaching 2 courses in the fall: (i) PHTH 6830: Generalized Linear Models and (ii) HSCI 5151: Methods for Observational Research 2.  
-
-Jul 2025. **[*JAMA Oncology* Publication]** [Considerations for Using Clinical Practice Data to Study COVID-19 Vaccines in Patients With Cancer](https://jamanetwork.com/journals/jamaoncology/fullarticle/2836496?guestAccessKey=0f7a1a7f-d3a0-43de-ad6b-94eafd8b77da&utm_source=jps&utm_medium=email&utm_campaign=author_alert-jamanetwork&utm_content=author-author_engagement&utm_term=1m) is published in *JAMA Oncology*.  
-
-Jul 2025. **[*ICML 2025* Publication]** [Bridging Fairness and Efficiency in Conformal Inference](https://openreview.net/pdf?id=Nxv7d5GjcY) has been accepted and will be presented at *ICML 2025* in Vancouver! Joint work with Chenyin Gao and Peter Gilbert.  
-  
-Jun 2025.  **[*JAMA Network Open* Publication]** [Addressing Distribution Shift for Robust and Trustworthy Prediction and Causal Inference in Clinical AI Settings](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2834887) is published in *JAMA Network Open*.  
-
-May 2025. **[*Biostatistics* Publication]** [A Surrogate Endpoint Based Provisional Approval Causal Roadmap, Illustrated by Vaccine Development](https://academic.oup.com/biostatistics/article/26/1/kxaf018/8171438?login=false) is accepted in *Biostatistics*.  Led by Peter Gilbert and James Peng, and born from FIORD 2024 with Theis Lange, Yun Lu, Lei Nie, Mei-Chiung Shih, Salina Waddy, Ken Wiley, Margot Yann, Zafar Zafari, Debashis Ghosh, Dean Follmann, Michael Juraska, and Ivan Diaz.  
-
-May 2025. **[Methods Workshop]** I am giving a [Methods Workshop](https://heller.brandeis.edu/spire-center/activities/index.html) at the Brandeis-Harvard SPIRE Center titled "Multi-Source Causal Inference Leveraging Transfer Learning".  
-
-Apr 2025. **[*HDSI Causal Seminar* Discussant]** I am the discussant for [Elias Bareinboim's talk "Towards Causal Artificial Intelligence"](https://datascience.harvard.edu/calendar_event/causal-seminar-elias-bareinboim/?mc_cid=069bf2711b&mc_eid=40fc9df331) at the Harvard Data Science Initiative Causal Seminar.  
-
-Mar 2025. **[*JASA* Publication]** [Federated Adaptive Causal Estimation (FACE) of Target Treatment Effects](https://www.tandfonline.com/doi/full/10.1080/01621459.2025.2453249) is published in *Journal of the American Statistical Association*. Joint work with Jue Hou, Kelly Cho, Rui Duan, and Tianxi Cai.  
-
-Jan 2025. **[Spring 2025 - Teaching PHTH 6800: Causal Inference in Public Health Research]** I will teach a PhD-level first course in causal inference.  
-
-Jan 2025. **[*JASA* Publication]** [Robust Inference for Federated Meta-Learning](https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2443246) is published in *Journal of the American Statistical Association*. Joint work with Zijian Guo, Xiudi Li, and Tianxi Cai.  
-
-Dec 2024. **[New preprint]** [On the Role of Surrogates in Conformal Inference of Individual Causal Effects](https://arxiv.org/pdf/2412.12365) is available on Arxiv. Joint work with Chenyin Gao and Peter Gilbert.  
-
-Dec 2024. **[ICSDS invited talk]** I will present [On the Role of Surrogates in Conformal Inference of Individual Causal Effects](https://arxiv.org/pdf/2412.12365) at the International Conference on Statistics and Data Science (ICSDS) in Nice, France.  
-
-Nov 2024. **[*NEJM Evidence* Publication]** [Truncated, Not Forgotten — Handling Left Truncation in Time-to-Event Studies](https://evidence.nejm.org/doi/full/10.1056/EVIDe2400384) is published in *NEJM Evidence*.    
- 
-Jul 2024. **[*The American Journal of Drug and Alcohol Abuse* Publication]** [Detecting Univariate, Bivariate, and Overall Effects of Drug Mixtures using Bayesian Kernel Machine Regression](https://www.tandfonline.com/doi/full/10.1080/00952990.2024.2380463) is published in *The American Journal of Drug and Alcohol Abuse*. Led by Jemar Bather, and with Alex Bennet, Luther Elliott, and Melody Goodman.  
-
-Jul 2024. **[[*WebENAR: Van Ryzin Award Highlights*]](https://www.enar.org/education/)** [Identifying Surrogate Markers in Real-world Comparative Effectiveness Research](https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9569) is published in *Statistics in Medicine.*  Joint work with Xuan Wang and Tianxi Cai.   
-
-May 2024. **[*ICML 2024* Publication]** [Multi-Source Conformal Inference Under Distribution Shift](https://proceedings.mlr.press/v235/liu24ag.html) has been accepted at *ICML 2024*! [[Code]](https://github.com/yiliu1998/Multi-Source-Conformal).  Joint work with Yi Liu, Alex Levis, and Sharon-Lise Normand.  
-
-Apr 2024. **[*AOAS* Publication]** [Privacy-Preserving, Communication-Efficient, and Target-Flexible Hospital Quality Measurement](https://projecteuclid.org/journals/annals-of-applied-statistics/volume-18/issue-2/Privacy-preserving-communication-efficient-and-target-flexible-hospital-quality-measurement/10.1214/23-AOAS1837.short) is published in the *Annals of Applied Statistics*.  Joint work with Yige Li, Bijan Niknam, and Jose Zubizarreta.  
-
-Jan 2024. **[Spring 2024 - Teaching HSCI 5151: Methods for Observational Studies 2]** Boston, MA.   
-
-Dec 2023. **[*NeurIPS 2023* Publication]** I will present [Multiply Robust Federated Estimation of Targeted Average Treatment Effects](https://neurips.cc/virtual/2023/poster/71928)  in New Orleans, LA. Joint work with Zhu Shen and Jose Zubizarreta.  
-
-Jul 2023. **[*NEJM Evidence* Publication]** [Breaking Free from the Hazard Ratio: Embracing the Restricted Mean Survival Time in Clinical Trials](https://evidence.nejm.org/doi/abs/10.1056/EVIDe2300142) is published in *NEJM Evidence*.  
-
-May 2023. **[Harvard Ph.D. Dissertation Defense!]** Boston, MA.  
-[On Causal Inference in Real World Settings](https://dash.harvard.edu/handle/1/37375748).   
-* *Thank you to my committee: Tianxi Cai, Lorenzo Trippa, Rui Duan, and Sebastian Schneeweiss!*
-
-
-
-
-
-
-
-
-
+<h1>Larry Han</h1><aside><img src="/images/larry-han-web.jpg" alt="Larry Han"><div class="contact">Assistant Professor of Biostatistics and Data Science<br>Brown University<br>Providence, RI
+<a href="mailto:larry_han@brown.edu">larry_han@brown.edu</a><div><a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ">Google Scholar</a><a href="https://github.com/larrylehan">GitHub</a></div></div></aside>
+<div>
+<p>I am an Assistant Professor of Biostatistics and Data Science at Brown University, with a joint appointment in the <a href="https://vivo.brown.edu/display/lhan39#All">Department of Biostatistics</a> and the <a href="https://dsi.brown.edu/people/larry-han">Brown Data Science Institute</a>. I am an Affiliate Investigator in the Vaccine and Infectious Disease Division at the <a href="https://www.fredhutch.org/en.html">Fred Hutch Cancer Center</a>.</p>
+<p><a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ&amp;hl=en&amp;oi=ao">My research</a> is in causal inference and uncertainty quantification for decision-making, with a focus on real-world problems (e.g., congenital heart defects, vaccine efficacy and safety, etc.) in public health and clinical medicine. My current work spans causal machine learning, conformal inference, data integration/federated learning, and survival analysis. I am particularly interested in learning from randomized trials and observational studies when data are distributed across institutions.</p>
+<p>I am recruiting postdoctoral fellows, PhD students, and research assistants interested in these areas. If you are interested, please feel free to email me at <a href="mailto:larry_han@brown.edu">larry_han@brown.edu</a>.</p>
+<p>You can apply for the open postdoctoral position through <strong><a href="https://apply.interfolio.com/199100">Interfolio</a></strong>.</p>
+<p style="clear:both">I received my PhD in <a href="https://www.hsph.harvard.edu/biostatistics/">Biostatistics at Harvard University</a>, advised by <a href="https://www.hsph.harvard.edu/profile/tianxi-cai/">Tianxi Cai</a> and <a href="https://www.hsph.harvard.edu/profile/lorenzo-trippa/">Lorenzo Trippa</a>. I then completed a postdoc in <a href="https://hcp.hms.harvard.edu/about">Health Care Policy at Harvard Medical School</a> with <a href="https://hcp.hms.harvard.edu/people/sharon-lise-normand">Sharon-Lise Normand</a>. I hold an AM in Biostatistics from Harvard, an MPhil in Healthcare Operations from the University of Cambridge (Gates Cambridge Scholar), an MA in Global Affairs from Tsinghua University (Schwarzman Scholar), and a BS in Public Health and Biostatistics from UNC-Chapel Hill (Morehead-Cain Scholar). Outside of work, I enjoy playing golf, staying up-to-date on global affairs, reading biographies, and cheering on the UNC Tar Heels.</p>
+<h2>Recent news</h2>
+<div class="news"><time datetime="2026-12">Dec 2026</time><div><a href="https://arxiv.org/abs/2501.18798">Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials</a> has been accepted at JASA! Led by Yi Liu, and with Alex Levis, Ke Zhu, Shu Yang, and Peter Gilbert.</div></div>
+<div class="news"><time datetime="2026-11">Nov 2026</time><div>(i) <a href="https://arxiv.org/pdf/2611.00417">Vector Incremental Treatment Effects</a> led by Denis Agniel and Max Rubinstein, and with Marcela Horvitz-Lennon and Sharon-Lise Normand, and (ii) <a href="https://arxiv.org/pdf/2611.26289">Causal Effect Estimation Under Uncertain Statistical Surrogacy</a> led by Yi Liu, and with Alex Levis and Shu Yang.</div></div>
+<div class="news"><time datetime="2026-09">Sep 2026</time><div><a href="https://openreview.net/forum?id=OPFzq5afFw&amp;noteId=OFfJ3hVBc5">History-Aware Conformal Prediction Sets for Censored Time-to-Event Outcomes</a> has been accepted at NeurIPS! Led by Yuyao Wang, and with Alex Levis and Shu Yang.</div></div>
+<div class="news"><time datetime="2026-07">Jul 2026</time><div><a href="https://link.springer.com/epdf/10.1007/s10742-026-00392-x?sharing_token=o8QKIZ48ztcPtuUBB1dtcve4RwlQNchNByi7wbcMAY6RI5ue6waJed8v5bdmuuMYSVz1buf2w72-RcrlXfI1ze4soOsc8MPrFYnJ44MyijgmvbxZTkvI_wifsEzu4gnUPLE3MHJtbua6eWpHV4KSvR939KsP18r0KRkj5GrDDqk%3D">Outcome Prediction Using Image Features with Conformal Quantile Regression: Application to Kidney Function</a> has been accepted at HSORM (Health Services and Outcomes Research Methodology)! Led by Jeremy Rubin, and with Jarcy Zee.</div></div>
+<div class="news"><time datetime="2026-07">Jul 2026</time><div><a href="https://openreview.net/forum?id=aYlM08uR9J">FACTOR: Fairness-Aligned Conformal Transport for Optimal Regions</a> has been accepted at STAI-X! Joint work with Chenyin Gao.</div></div>
+<details id="older"><summary><span>Show older news</span><span>Hide older news</span></summary>
+<div class="news"><time datetime="2026-03">Mar 2026</time><div><a href="https://arxiv.org/pdf/2411.16902">Bounding Causal Effects with an Unknown Mixture of Informative and Non-informative Censoring</a> has been accepted at JCI! Led by Max Rubinstein and Denis Agniel, and with Marcela Horvitz-Lennon and Sharon-Lise Normand.</div></div>
+<div class="news"><time datetime="2026-01">Jan 2026</time><div><a href="https://openreview.net/forum?id=aTxnsFFO7t&amp;noteId=cmE8QnmGC9">Privacy-Protected Causal Survival Analysis Under Distribution Shift</a> has been accepted at ICLR 2026! Led by Yi Liu, and with Alex Levis, Ke Zhu, Shu Yang, and Peter Gilbert.</div></div>
+<div class="news"><time datetime="2025-12">Dec 2025</time><div>I will be the PI on a new study, <a href="https://www.pcori.org/research-results/2025/developing-methods-uncertainty-predictions-artificial-intelligence-models">Developing Accurate and Practical Methods To Quantify Uncertainty in Predictions Made by Artificial Intelligence Models</a>, funded by PCORI for $1+ million, Mar 2026 - Feb 2029!</div></div>
+<div class="news"><time datetime="2025-10">Oct 2025</time><div><a href="https://arxiv.org/abs/2501.08945">COADVISE: Covariate Adjustment with Variable Selection in Randomized Controlled Trials</a> is accepted in <em>JRSS-A</em>! Led by Yi Liu, and with Ke Zhu and Shu Yang.</div></div>
+<div class="news"><time datetime="2025-09">Sep 2025</time><div><a href="https://reporter.nih.gov/search/vhResbUI9UWt68NtmXm2Qg/project-details/11213127">Causal Machine Learning Methods to Study Individual Vaccine Efficacy Using Multi-Source Data</a> is funded by the NIAID!<ul>
+<li>Mentors: Peter Gilbert, Sharon-Lise Normand, Michael Hudgens, Andrea Troxel, Alex Vespignani, Lindsey Baden, Dan Barouch</li></ul></div></div>
+<div class="news"><time datetime="2025-09">Sep 2025</time><div>I am teaching 2 courses in the fall: (i) PHTH 6830: Generalized Linear Models and (ii) HSCI 5151: Methods for Observational Research 2.</div></div>
+<div class="news"><time datetime="2025-07">Jul 2025</time><div><a href="https://jamanetwork.com/journals/jamaoncology/fullarticle/2836496?guestAccessKey=0f7a1a7f-d3a0-43de-ad6b-94eafd8b77da&amp;utm_source=jps&amp;utm_medium=email&amp;utm_campaign=author_alert-jamanetwork&amp;utm_content=author-author_engagement&amp;utm_term=1m">Considerations for Using Clinical Practice Data to Study COVID-19 Vaccines in Patients With Cancer</a> is published in <em>JAMA Oncology</em>.</div></div>
+<div class="news"><time datetime="2025-07">Jul 2025</time><div><a href="https://openreview.net/pdf?id=Nxv7d5GjcY">Bridging Fairness and Efficiency in Conformal Inference</a> has been accepted and will be presented at <em>ICML 2025</em> in Vancouver! Joint work with Chenyin Gao and Peter Gilbert.</div></div>
+<div class="news"><time datetime="2025-06">Jun 2025</time><div><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2834887">Addressing Distribution Shift for Robust and Trustworthy Prediction and Causal Inference in Clinical AI Settings</a> is published in <em>JAMA Network Open</em>.</div></div>
+<div class="news"><time datetime="2025-05">May 2025</time><div><a href="https://academic.oup.com/biostatistics/article/26/1/kxaf018/8171438?login=false">A Surrogate Endpoint Based Provisional Approval Causal Roadmap, Illustrated by Vaccine Development</a> is accepted in <em>Biostatistics</em>. Led by Peter Gilbert and James Peng, and born from FIORD 2024 with Theis Lange, Yun Lu, Lei Nie, Mei-Chiung Shih, Salina Waddy, Ken Wiley, Margot Yann, Zafar Zafari, Debashis Ghosh, Dean Follmann, Michael Juraska, and Ivan Diaz.</div></div>
+<div class="news"><time datetime="2025-05">May 2025</time><div>I am giving a <a href="https://heller.brandeis.edu/spire-center/activities/index.html">Methods Workshop</a> at the Brandeis-Harvard SPIRE Center titled “Multi-Source Causal Inference Leveraging Transfer Learning”.</div></div>
+<div class="news"><time datetime="2025-04">Apr 2025</time><div>I am the discussant for <a href="https://datascience.harvard.edu/calendar_event/causal-seminar-elias-bareinboim/?mc_cid=069bf2711b&amp;mc_eid=40fc9df331">Elias Bareinboim’s talk “Towards Causal Artificial Intelligence”</a> at the Harvard Data Science Initiative Causal Seminar.</div></div>
+<div class="news"><time datetime="2025-03">Mar 2025</time><div><a href="https://www.tandfonline.com/doi/full/10.1080/01621459.2025.2453249">Federated Adaptive Causal Estimation (FACE) of Target Treatment Effects</a> is published in <em>Journal of the American Statistical Association</em>. Joint work with Jue Hou, Kelly Cho, Rui Duan, and Tianxi Cai.</div></div>
+<div class="news"><time datetime="2025-01">Jan 2025</time><div>I will teach a PhD-level first course in causal inference.</div></div>
+<div class="news"><time datetime="2025-01">Jan 2025</time><div><a href="https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2443246">Robust Inference for Federated Meta-Learning</a> is published in <em>Journal of the American Statistical Association</em>. Joint work with Zijian Guo, Xiudi Li, and Tianxi Cai.</div></div>
+<div class="news"><time datetime="2024-12">Dec 2024</time><div><a href="https://arxiv.org/pdf/2412.12365">On the Role of Surrogates in Conformal Inference of Individual Causal Effects</a> is available on Arxiv. Joint work with Chenyin Gao and Peter Gilbert.</div></div>
+<div class="news"><time datetime="2024-12">Dec 2024</time><div>I will present <a href="https://arxiv.org/pdf/2412.12365">On the Role of Surrogates in Conformal Inference of Individual Causal Effects</a> at the International Conference on Statistics and Data Science (ICSDS) in Nice, France.</div></div>
+<div class="news"><time datetime="2024-11">Nov 2024</time><div><a href="https://evidence.nejm.org/doi/full/10.1056/EVIDe2400384">Truncated, Not Forgotten — Handling Left Truncation in Time-to-Event Studies</a> is published in <em>NEJM Evidence</em>.</div></div>
+<div class="news"><time datetime="2024-07">Jul 2024</time><div><a href="https://www.tandfonline.com/doi/full/10.1080/00952990.2024.2380463">Detecting Univariate, Bivariate, and Overall Effects of Drug Mixtures using Bayesian Kernel Machine Regression</a> is published in <em>The American Journal of Drug and Alcohol Abuse</em>. Led by Jemar Bather, and with Alex Bennet, Luther Elliott, and Melody Goodman.</div></div>
+<div class="news"><time datetime="2024-07">Jul 2024</time><div><strong><a href="https://www.enar.org/education/">[<em>WebENAR: Van Ryzin Award Highlights</em>]</a></strong> <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9569">Identifying Surrogate Markers in Real-world Comparative Effectiveness Research</a> is published in <em>Statistics in Medicine.</em> Joint work with Xuan Wang and Tianxi Cai.</div></div>
+<div class="news"><time datetime="2024-05">May 2024</time><div><a href="https://proceedings.mlr.press/v235/liu24ag.html">Multi-Source Conformal Inference Under Distribution Shift</a> has been accepted at <em>ICML 2024</em>! <a href="https://github.com/yiliu1998/Multi-Source-Conformal">[Code]</a>. Joint work with Yi Liu, Alex Levis, and Sharon-Lise Normand.</div></div>
+<div class="news"><time datetime="2024-04">Apr 2024</time><div><a href="https://projecteuclid.org/journals/annals-of-applied-statistics/volume-18/issue-2/Privacy-preserving-communication-efficient-and-target-flexible-hospital-quality-measurement/10.1214/23-AOAS1837.short">Privacy-Preserving, Communication-Efficient, and Target-Flexible Hospital Quality Measurement</a> is published in the <em>Annals of Applied Statistics</em>. Joint work with Yige Li, Bijan Niknam, and Jose Zubizarreta.</div></div>
+<div class="news"><time datetime="2024-01">Jan 2024</time><div>Boston, MA.</div></div>
+<div class="news"><time datetime="2023-12">Dec 2023</time><div>I will present <a href="https://neurips.cc/virtual/2023/poster/71928">Multiply Robust Federated Estimation of Targeted Average Treatment Effects</a> in New Orleans, LA. Joint work with Zhu Shen and Jose Zubizarreta.</div></div>
+<div class="news"><time datetime="2023-07">Jul 2023</time><div><a href="https://evidence.nejm.org/doi/abs/10.1056/EVIDe2300142">Breaking Free from the Hazard Ratio: Embracing the Restricted Mean Survival Time in Clinical Trials</a> is published in <em>NEJM Evidence</em>.</div></div>
+<div class="news"><time datetime="2023-05">May 2023</time><div>Boston, MA.<br /> <a href="https://dash.harvard.edu/handle/1/37375748">On Causal Inference in Real World Settings</a>.<ul>
+<li><em>Thank you to my committee: Tianxi Cai, Lorenzo Trippa, Rui Duan, and Sebastian Schneeweiss!</em></li></ul></div></div></details></div>

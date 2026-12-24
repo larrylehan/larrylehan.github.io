@@ -1,0 +1,77 @@
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#181818;font:16px/1.34 Georgia,'Times New Roman',serif;--link:#224b8d;--head:#456da9;--line:#aaa}
+.wrapper{max-width:1000px;margin:18px auto 0;display:grid;grid-template-columns:106px minmax(0,1fr);gap:20px;padding:0 16px}
+nav{background:#f6f6f6;border:1px solid #ddd;padding:17px 10px 40px}
+nav>a{color:#191919;font-weight:bold;border-bottom:1px solid #888;display:block;margin-bottom:4px}
+nav div a{display:block;line-height:1.6;margin-left:7px}
+a,button{color:var(--link);text-decoration:none}
+a:hover,button:hover,[aria-current]{text-decoration:underline;text-underline-offset:3px}
+p{margin:0 0 .78em}
+h1,h2,h3{line-height:1.18;color:var(--head);margin:0 0 10px}
+h1{font-size:1.55em;border-bottom:3px double var(--line);padding:4px 0 5px;margin-bottom:17px}
+h2{font-size:1.21em;border-bottom:1px solid var(--line);padding-bottom:3px;margin-top:20px}
+h3{font-size:1.04em;margin-bottom:2px}
+.home>aside{float:left;width:180px;margin:0 24px 12px 0}
+img{width:100%;display:block;object-fit:cover}
+.contact{margin-top:9px;font-size:.91em;line-height:1.36}
+.contact>a{display:block;margin:6px 0 3px}
+.contact div{display:flex;gap:14px}
+.home h2{clear:both}
+body .contact{font-size:14px}
+body .home>aside{margin-bottom:4px}
+ @media(min-width:741px){body nav>a{font-size:0}
+body nav>a:after{content:"menu";font-size:16px}
+}
+.news{display:grid;grid-template-columns:88px auto;margin:8px 0}
+time{font-style:italic}
+.members article{display:grid;grid-template-columns:96px auto;gap:18px;margin:14px 0;align-items:center;max-width:755px}
+.members img{aspect-ratio:1/1.09;object-position:50% 29%}
+.role{font-style:italic;color:#454545;font-size:.95em}
+.members p{margin:5px 0 0}
+.tools{display:flex;justify-content:space-between;flex-wrap:wrap;gap:7px}
+.tools span{padding:0 7px;color:#999}
+button{font:inherit;background:transparent;border:none;padding:0;cursor:pointer}
+button[aria-pressed=true]{color:inherit;font-weight:bold}
+section article{display:list-item;margin:0 0 11px 24px}
+section article>div{display:inline}
+section article>div:after{content:'. '}
+.title{display:block;font-weight:bold}
+footer{margin-top:24px;border-top:1px solid #ccc;padding-top:9px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;color:#686868;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:740px){
+.wrapper{display:block;margin-top:0}
+nav{padding:12px 0;margin:0 0 16px;display:block;border:none;background:#fff;border-bottom:1px solid #ccc}
+nav>a{display:block;font-size:19px;border:none;margin:0 0 7px}
+nav div{display:flex;justify-content:space-between;gap:2px}
+nav div a{margin:0;font-size:clamp(12px,3.5vw,15px)}
+.home>aside{display:flex;align-items:center;gap:15px;float:none;width:100%;margin:0 0 17px}
+.home img{width:33%}
+.contact{font-size:13px;margin:0}
+.contact div{gap:9px}
+.members article{grid-template-columns:24% auto;gap:12px;align-items:start}
+.news{grid-template-columns:76px auto}
+time{font-size:14px}
+.home h1{display:none}
+.contact:before{content:'Larry Han';display:block;font-weight:bold;font-size:17px}
+}
+main{min-width:0;overflow-wrap:anywhere}
+details{margin:10px 0 16px}
+summary{cursor:pointer;color:var(--link)}
+summary:hover{text-decoration:underline}
+details p{margin:8px 0 12px 18px}
+#cv li{margin:4px 0}
+#cv ul{padding-left:22px}
+#teaching h3{margin:16px 0 3px}
+#teaching details{margin:3px 0 15px}
+#teaching summary{font-size:.92em}
+#talks summary{font-weight:bold}
+#talks details{border-bottom:1px solid #ddd;padding-bottom:8px;margin:10px 0}
+nav>div{position:sticky;top:16px}
+@media(max-width:740px){nav>div{position:static}
+}
+#older:not([open]) summary span+span,#older[open] summary span:first-child{display:none}
+#older summary{padding:5px 0;width:fit-content}
+#home .news{margin:12px 0}
+#home .news ul{margin:4px 0;padding-left:20px}
+#home time{white-space:nowrap}
+nav a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid currentColor; }

@@ -1,0 +1,41 @@
+# Copy an entry and edit it. Keep the two spaces before each field.
+# Use the exact group name to join a section, or type a new one to create it.
+# Groups and people appear in the order first listed here.
+# For a former member, change group to Alumni and update role and bio.
+# Upload a photo to images/people/ and enter only the filename.
+# Omit website or photo if unavailable. Both are optional.
+
+- name: Yuyao Wang
+  group: Postdoctoral fellows
+  role: Biostatistics
+  website: https://wangyuyao98.github.io/
+  photo: yuyao-wang.jpg
+  bio: Yuyao studies how to predict the time to an event when follow-up ends early for some patients. Her interests also include causal inference and missing data.
+
+- name: Wookyeong Song
+  group: Postdoctoral fellows
+  role: Data Science & Biostatistics
+  website: https://wookyeongsong.github.io/
+  photo: wookyeong-song.jpg
+  bio: Wookyeong studies how to learn treatment rules while limiting the risk of harm. Other interests include the analysis of curves and distributions.
+
+- name: Jaewon Lim
+  group: Postdoctoral fellows
+  role: Biostatistics
+  website: https://imjaewon07.github.io/
+  photo: jaewon-lim.jpg
+  bio: Jaewon studies how to combine data from several sources to estimate how an outcome changes with treatment dose.
+
+- name: Zhiyue (Daisy) Mo
+  group: PhD students
+  role: Biostatistics
+  website: https://zhiyuemo.github.io/
+  photo: zhiyue-mo.jpg
+  bio: Daisy works on conformal prediction, doubly robust estimation, and fairness in public health decisions.
+
+- name: Yi Liu
+  group: Alumni
+  role: PhD in Statistics, NC State
+  website: https://yiliu1998.github.io/
+  photo: yi-liu.jpg
+  bio: I co-advised Yi with Shu Yang at NC State. Yi went on to a postdoc with Yingqi Zhao at Fred Hutch Cancer Center.

@@ -6,22 +6,27 @@ tab: people
 ---
 <header>
 <h1>People</h1>
-<p>Our group brings together researchers in biostatistics and data science at Brown. If you’re interested in working with us, please <a href="mailto:larry_han@brown.edu">get in touch</a>.</p></header><div class="group">
-<h2>Postdoctoral fellows</h2><div class="members">
-<article><a href="https://wangyuyao98.github.io/"><img alt="Yuyao Wang" src="/images/people/yuyao-wang.jpg"></a><div>
-<h3><a href="https://wangyuyao98.github.io/">Yuyao Wang</a></h3><div class="role">Biostatistics</div>
-<p>Yuyao studies how to predict the time to an event when follow-up ends early for some patients. Her interests also include causal inference and missing data.</p></div></article>
-<article><a href="https://wookyeongsong.github.io/"><img alt="Wookyeong Song" src="/images/people/wookyeong-song.jpg"></a><div>
-<h3><a href="https://wookyeongsong.github.io/">Wookyeong Song</a></h3><div class="role">Data Science & Biostatistics</div>
-<p>Wookyeong studies how to learn treatment rules while limiting the risk of harm. Other interests include the analysis of curves and distributions.</p></div></article>
-<article><a href="https://imjaewon07.github.io/"><img alt="Jaewon Lim" src="/images/people/jaewon-lim.jpg"></a><div>
-<h3><a href="https://imjaewon07.github.io/">Jaewon Lim</a></h3><div class="role">Biostatistics</div>
-<p>Jaewon studies how to combine data from several sources to estimate how an outcome changes with treatment dose.</p></div></article></div></div><div class="pair"><div class="group">
-<h2>PhD students</h2><div class="members">
-<article><a href="https://zhiyuemo.github.io/"><img alt="Zhiyue (Daisy) Mo" src="/images/people/zhiyue-mo.jpg"></a><div>
-<h3><a href="https://zhiyuemo.github.io/">Zhiyue (Daisy) Mo</a></h3><div class="role">Biostatistics</div>
-<p>Daisy works on conformal prediction, doubly robust estimation, and fairness in public health decisions.</p></div></article></div></div><div class="group">
-<h2>Alumni</h2><div class="members">
-<article><a href="https://yiliu1998.github.io/"><img alt="Yi Liu" src="/images/people/yi-liu.jpg"></a><div>
-<h3><a href="https://yiliu1998.github.io/">Yi Liu</a></h3><div class="role">PhD in Statistics, NC State</div>
-<p>I co-advised Yi with Shu Yang at NC State. Yi went on to a postdoc with Yingqi Zhao at Fred Hutch Cancer Center.</p></div></article></div></div></div>
+<p>Our group brings together researchers in biostatistics and data science at Brown. If you’re interested in working with us, please <a href="mailto:larry_han@brown.edu">get in touch</a>.</p></header>
+{% assign groups = site.data.people | map: 'group' | uniq %}
+{% for group in groups %}
+<div class="group">
+<h2>{{ group | escape }}</h2>
+<div class="members">
+{% assign members = site.data.people | where: 'group', group %}
+{% for person in members %}
+<article>
+{% if person.photo and person.photo != empty %}
+{% if person.website and person.website != empty %}<a href="{{ person.website | escape }}">{% endif %}
+<img alt="{{ person.name | escape }}" src="/images/people/{{ person.photo | escape }}">
+{% if person.website and person.website != empty %}</a>{% endif %}
+{% endif %}
+<div class="profile">
+<h3>{% if person.website and person.website != empty %}<a href="{{ person.website | escape }}">{{ person.name | escape }}</a>{% else %}{{ person.name | escape }}{% endif %}</h3>
+{% if person.role %}<div class="role">{{ person.role | escape }}</div>{% endif %}
+{% if person.bio %}<p>{{ person.bio | escape }}</p>{% endif %}
+</div>
+</article>
+{% endfor %}
+</div>
+</div>
+{% endfor %}

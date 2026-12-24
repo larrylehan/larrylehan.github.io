@@ -1,0 +1,106 @@
+# Copy the example below and add it above the first announcement.
+# Use a quoted YYYY-MM. Entries in the same month keep their order here.
+# For links, write [link text](https://example.org). Plain text works too.
+# Example (remove the leading # and space on each line):
+# - month: "2027-01"
+#   text: "Our [new paper](https://example.org/paper) is out."
+
+- month: "2026-12"
+  text: "[Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials](https://arxiv.org/abs/2501.18798) has been accepted at JASA! Led by Yi Liu, and with Alex Levis, Ke Zhu, Shu Yang, and Peter Gilbert."
+
+- month: "2026-11"
+  text: "(i) [Vector Incremental Treatment Effects](https://arxiv.org/pdf/2611.00417) led by Denis Agniel and Max Rubinstein, and with Marcela Horvitz-Lennon and Sharon-Lise Normand, and (ii) [Causal Effect Estimation Under Uncertain Statistical Surrogacy](https://arxiv.org/pdf/2611.26289) led by Yi Liu, and with Alex Levis and Shu Yang."
+
+- month: "2026-09"
+  text: "[History-Aware Conformal Prediction Sets for Censored Time-to-Event Outcomes](https://openreview.net/forum?id=OPFzq5afFw&noteId=OFfJ3hVBc5) has been accepted at NeurIPS! Led by Yuyao Wang, and with Alex Levis and Shu Yang."
+
+- month: "2026-07"
+  text: "[Outcome Prediction Using Image Features with Conformal Quantile Regression: Application to Kidney Function](https://link.springer.com/epdf/10.1007/s10742-026-00392-x?sharing_token=o8QKIZ48ztcPtuUBB1dtcve4RwlQNchNByi7wbcMAY6RI5ue6waJed8v5bdmuuMYSVz1buf2w72-RcrlXfI1ze4soOsc8MPrFYnJ44MyijgmvbxZTkvI_wifsEzu4gnUPLE3MHJtbua6eWpHV4KSvR939KsP18r0KRkj5GrDDqk%3D) has been accepted at HSORM (Health Services and Outcomes Research Methodology)! Led by Jeremy Rubin, and with Jarcy Zee."
+
+- month: "2026-07"
+  text: "[FACTOR: Fairness-Aligned Conformal Transport for Optimal Regions](https://openreview.net/forum?id=aYlM08uR9J) has been accepted at STAI-X! Joint work with Chenyin Gao."
+
+- month: "2026-03"
+  text: "[Bounding Causal Effects with an Unknown Mixture of Informative and Non-informative Censoring](https://arxiv.org/pdf/2411.16902) has been accepted at JCI! Led by Max Rubinstein and Denis Agniel, and with Marcela Horvitz-Lennon and Sharon-Lise Normand."
+
+- month: "2026-01"
+  text: "[Privacy-Protected Causal Survival Analysis Under Distribution Shift](https://openreview.net/forum?id=aTxnsFFO7t&noteId=cmE8QnmGC9) has been accepted at ICLR 2026! Led by Yi Liu, and with Alex Levis, Ke Zhu, Shu Yang, and Peter Gilbert."
+
+- month: "2025-12"
+  text: "I will be the PI on a new study, [Developing Accurate and Practical Methods To Quantify Uncertainty in Predictions Made by Artificial Intelligence Models](https://www.pcori.org/research-results/2025/developing-methods-uncertainty-predictions-artificial-intelligence-models), funded by PCORI for $1+ million, Mar 2026 - Feb 2029!"
+
+- month: "2025-10"
+  text: "[COADVISE: Covariate Adjustment with Variable Selection in Randomized Controlled Trials](https://arxiv.org/abs/2501.08945) is accepted in *JRSS-A*! Led by Yi Liu, and with Ke Zhu and Shu Yang."
+
+- month: "2025-09"
+  text: |-
+    [Causal Machine Learning Methods to Study Individual Vaccine Efficacy Using Multi-Source Data](https://reporter.nih.gov/search/vhResbUI9UWt68NtmXm2Qg/project-details/11213127) is funded by the NIAID!
+
+    - Mentors: Peter Gilbert, Sharon-Lise Normand, Michael Hudgens, Andrea Troxel, Alex Vespignani, Lindsey Baden, Dan Barouch
+
+- month: "2025-09"
+  text: "I am teaching 2 courses in the fall: (i) PHTH 6830: Generalized Linear Models and (ii) HSCI 5151: Methods for Observational Research 2."
+
+- month: "2025-07"
+  text: "[Considerations for Using Clinical Practice Data to Study COVID-19 Vaccines in Patients With Cancer](https://jamanetwork.com/journals/jamaoncology/fullarticle/2836496?guestAccessKey=0f7a1a7f-d3a0-43de-ad6b-94eafd8b77da&utm_source=jps&utm_medium=email&utm_campaign=author_alert-jamanetwork&utm_content=author-author_engagement&utm_term=1m) is published in *JAMA Oncology*."
+
+- month: "2025-07"
+  text: "[Bridging Fairness and Efficiency in Conformal Inference](https://openreview.net/pdf?id=Nxv7d5GjcY) has been accepted and will be presented at *ICML 2025* in Vancouver! Joint work with Chenyin Gao and Peter Gilbert."
+
+- month: "2025-06"
+  text: "[Addressing Distribution Shift for Robust and Trustworthy Prediction and Causal Inference in Clinical AI Settings](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2834887) is published in *JAMA Network Open*."
+
+- month: "2025-05"
+  text: "[A Surrogate Endpoint Based Provisional Approval Causal Roadmap, Illustrated by Vaccine Development](https://academic.oup.com/biostatistics/article/26/1/kxaf018/8171438?login=false) is accepted in *Biostatistics*. Led by Peter Gilbert and James Peng, and born from FIORD 2024 with Theis Lange, Yun Lu, Lei Nie, Mei-Chiung Shih, Salina Waddy, Ken Wiley, Margot Yann, Zafar Zafari, Debashis Ghosh, Dean Follmann, Michael Juraska, and Ivan Diaz."
+
+- month: "2025-05"
+  text: "I am giving a [Methods Workshop](https://heller.brandeis.edu/spire-center/activities/index.html) at the Brandeis-Harvard SPIRE Center titled “Multi-Source Causal Inference Leveraging Transfer Learning”."
+
+- month: "2025-04"
+  text: "I am the discussant for [Elias Bareinboim’s talk “Towards Causal Artificial Intelligence”](https://datascience.harvard.edu/calendar_event/causal-seminar-elias-bareinboim/?mc_cid=069bf2711b&mc_eid=40fc9df331) at the Harvard Data Science Initiative Causal Seminar."
+
+- month: "2025-03"
+  text: "[Federated Adaptive Causal Estimation (FACE) of Target Treatment Effects](https://www.tandfonline.com/doi/full/10.1080/01621459.2025.2453249) is published in *Journal of the American Statistical Association*. Joint work with Jue Hou, Kelly Cho, Rui Duan, and Tianxi Cai."
+
+- month: "2025-01"
+  text: "I will teach a PhD-level first course in causal inference."
+
+- month: "2025-01"
+  text: "[Robust Inference for Federated Meta-Learning](https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2443246) is published in *Journal of the American Statistical Association*. Joint work with Zijian Guo, Xiudi Li, and Tianxi Cai."
+
+- month: "2024-12"
+  text: "[On the Role of Surrogates in Conformal Inference of Individual Causal Effects](https://arxiv.org/pdf/2412.12365) is available on Arxiv. Joint work with Chenyin Gao and Peter Gilbert."
+
+- month: "2024-12"
+  text: "I will present [On the Role of Surrogates in Conformal Inference of Individual Causal Effects](https://arxiv.org/pdf/2412.12365) at the International Conference on Statistics and Data Science (ICSDS) in Nice, France."
+
+- month: "2024-11"
+  text: "[Truncated, Not Forgotten — Handling Left Truncation in Time-to-Event Studies](https://evidence.nejm.org/doi/full/10.1056/EVIDe2400384) is published in *NEJM Evidence*."
+
+- month: "2024-07"
+  text: "[Detecting Univariate, Bivariate, and Overall Effects of Drug Mixtures using Bayesian Kernel Machine Regression](https://www.tandfonline.com/doi/full/10.1080/00952990.2024.2380463) is published in *The American Journal of Drug and Alcohol Abuse*. Led by Jemar Bather, and with Alex Bennet, Luther Elliott, and Melody Goodman."
+
+- month: "2024-07"
+  text: "**[\\[*WebENAR: Van Ryzin Award Highlights*\\]](https://www.enar.org/education/)** [Identifying Surrogate Markers in Real-world Comparative Effectiveness Research](https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9569) is published in *Statistics in Medicine.* Joint work with Xuan Wang and Tianxi Cai."
+
+- month: "2024-05"
+  text: "[Multi-Source Conformal Inference Under Distribution Shift](https://proceedings.mlr.press/v235/liu24ag.html) has been accepted at *ICML 2024*! [\\[Code\\]](https://github.com/yiliu1998/Multi-Source-Conformal). Joint work with Yi Liu, Alex Levis, and Sharon-Lise Normand."
+
+- month: "2024-04"
+  text: "[Privacy-Preserving, Communication-Efficient, and Target-Flexible Hospital Quality Measurement](https://projecteuclid.org/journals/annals-of-applied-statistics/volume-18/issue-2/Privacy-preserving-communication-efficient-and-target-flexible-hospital-quality-measurement/10.1214/23-AOAS1837.short) is published in the *Annals of Applied Statistics*. Joint work with Yige Li, Bijan Niknam, and Jose Zubizarreta."
+
+- month: "2024-01"
+  text: "Boston, MA."
+
+- month: "2023-12"
+  text: "I will present [Multiply Robust Federated Estimation of Targeted Average Treatment Effects](https://neurips.cc/virtual/2023/poster/71928) in New Orleans, LA. Joint work with Zhu Shen and Jose Zubizarreta."
+
+- month: "2023-07"
+  text: "[Breaking Free from the Hazard Ratio: Embracing the Restricted Mean Survival Time in Clinical Trials](https://evidence.nejm.org/doi/abs/10.1056/EVIDe2300142) is published in *NEJM Evidence*."
+
+- month: "2023-05"
+  text: |-
+    Boston, MA.
+    [On Causal Inference in Real World Settings](https://dash.harvard.edu/handle/1/37375748).
+
+    - *Thank you to my committee: Tianxi Cai, Lorenzo Trippa, Rui Duan, and Sebastian Schneeweiss!*

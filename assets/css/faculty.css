@@ -88,3 +88,5 @@ nav a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px 
 .project pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0}
 #software code{font-size:.91em}
 @media(max-width:420px){nav div{flex-wrap:wrap;column-gap:8px;justify-content:flex-start;row-gap:4px}}
+#home .news p{margin:0}
+.members .profile:only-child{grid-column:1 / -1}

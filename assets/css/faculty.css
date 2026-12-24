@@ -75,3 +75,9 @@ nav>div{position:sticky;top:16px}
 #home .news ul{margin:4px 0;padding-left:20px}
 #home time{white-space:nowrap}
 nav a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid currentColor; }
+.bibliography .tools [aria-current]{color:inherit;font-weight:bold;text-decoration:none}
+.jump{display:flex;flex-wrap:wrap;gap:4px 18px;margin:12px 0;font-size:.94em}
+.bibliography article{font-size:.94em;margin-bottom:14px}
+.bibliography .title{font-size:1.07em}
+.bibliography .back{font-size:.9em}
+.bibliography section{scroll-margin-top:10px}

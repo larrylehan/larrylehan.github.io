@@ -16,14 +16,3 @@ if (older) {
   summary.after(...archive);
   older.hidden = !archive.length;
 }
-
-const buttons = document.querySelectorAll("#research .tools button");
-const lists = document.querySelectorAll("#research .list");
-buttons.forEach((button, index) => {
-  button.addEventListener("click", () => {
-    buttons.forEach((item, i) => {
-      item.setAttribute("aria-pressed", String(i === index));
-      lists[i].hidden = i !== index;
-    });
-  });
-});

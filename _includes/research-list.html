@@ -1,0 +1,51 @@
+{% assign years = site.data.publications | map: 'year' | uniq | sort | reverse %}
+{% assign topics = 'causal,ml,health' | split: ',' %}
+{% assign names = 'Causal Inference & Data Fusion|Trustworthy Machine Learning|Medicine & Public Health' | split: '|' %}
+{% if page.view == 'year' %}
+  {% assign groups = years %}
+{% else %}
+  {% assign groups = topics %}
+{% endif %}
+<div class="bibliography">
+<h1>Research</h1>
+<div class="tools">
+  <div>Publications &nbsp;
+    <a href="/publications/"{% if page.view == 'topic' %} aria-current="page"{% endif %}>by topic</a><span>/</span><a href="/publications/all/"{% if page.view == 'year' %} aria-current="page"{% endif %}>by year</a>
+  </div>
+  <a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ">Google Scholar</a>
+</div>
+<div class="jump">
+{% for group in groups %}
+  <a href="#papers-{{ group }}">{% if page.view == 'year' %}{{ group }}{% else %}{{ names[forloop.index0] | escape }}{% endif %}</a>
+{% endfor %}
+</div>
+{% for group in groups %}
+<section id="papers-{{ group }}">
+{% if page.view == 'year' %}
+  <h2>{{ group }}</h2>
+  {% assign papers = site.data.publications | where: 'year', group %}
+{% else %}
+  <h2>{{ names[forloop.index0] | escape }}</h2>
+  {% case group %}
+    {% when 'causal' %}<p>When can evidence from one hospital improve treatment decisions at another? I study how to combine data across trials, health systems, and populations, including settings where patient records cannot be shared.</p>
+    {% when 'ml' %}<p>How reliable is a prediction for a patient who differs from those used to train a model? I work on conformal prediction, uncertainty quantification, and fairness across patient groups.</p>
+    {% when 'health' %}<p>My collaborations range from studying which patients are at risk of heart failure to evaluating ways to increase HIV testing and improve access to care.</p>
+  {% endcase %}
+  {% assign papers = site.data.publications | where: 'topic', group %}
+{% endif %}
+{% for year in years %}
+  {% for paper in papers %}
+    {% if paper.year == year %}
+    <article>
+      <a class="title" href="{{ paper.paper | escape }}">{{ paper.title | escape }}</a>
+      {{ paper.authors | escape | replace: 'Han, L.', '<strong>Han, L.</strong>' }}
+      <em>{{ paper.venue | escape }}</em>, {{ paper.year }}.
+      {% if paper.code %}<a href="{{ paper.code | escape }}">[code]</a>{% endif %}
+    </article>
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+<a class="back" href="#research">Back to top</a>
+</section>
+{% endfor %}
+</div>

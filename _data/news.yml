@@ -34,7 +34,7 @@
 
 - month: "2025-09"
   text: |-
-    [Causal Machine Learning Methods to Study Individual Vaccine Efficacy Using Multi-Source Data](https://reporter.nih.gov/search/vhResbUI9UWt68NtmXm2Qg/project-details/11213127) is funded by the NIAID!
+    I received an NIH K01 award from NIAID for [Causal Machine Learning Methods to Study Individual Vaccine Efficacy Using Multi-Source Data](https://reporter.nih.gov/search/vhResbUI9UWt68NtmXm2Qg/project-details/11213127)!
 
     - Mentors: Peter Gilbert, Sharon-Lise Normand, Michael Hudgens, Andrea Troxel, Alex Vespignani, Lindsey Baden, Dan Barouch
 
@@ -63,16 +63,16 @@
   text: "[Federated Adaptive Causal Estimation (FACE) of Target Treatment Effects](https://www.tandfonline.com/doi/full/10.1080/01621459.2025.2453249) is published in *Journal of the American Statistical Association*. Joint work with Jue Hou, Kelly Cho, Rui Duan, and Tianxi Cai."
 
 - month: "2025-01"
-  text: "I will teach a PhD-level first course in causal inference."
+  text: "This spring I will teach PHTH 6800, Causal Inference in Public Health Research, an introductory PhD course."
 
 - month: "2025-01"
   text: "[Robust Inference for Federated Meta-Learning](https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2443246) is published in *Journal of the American Statistical Association*. Joint work with Zijian Guo, Xiudi Li, and Tianxi Cai."
 
 - month: "2024-12"
-  text: "[On the Role of Surrogates in Conformal Inference of Individual Causal Effects](https://arxiv.org/pdf/2412.12365) is available on Arxiv. Joint work with Chenyin Gao and Peter Gilbert."
+  text: "[On the Role of Surrogates in Conformal Inference of Individual Causal Effects](https://arxiv.org/pdf/2412.12365) is available as a preprint on arXiv. Joint work with Chenyin Gao and Peter Gilbert."
 
 - month: "2024-12"
-  text: "I will present [On the Role of Surrogates in Conformal Inference of Individual Causal Effects](https://arxiv.org/pdf/2412.12365) at the International Conference on Statistics and Data Science (ICSDS) in Nice, France."
+  text: "I will present [On the Role of Surrogates in Conformal Inference of Individual Causal Effects](https://arxiv.org/pdf/2412.12365) as an invited speaker at the International Conference on Statistics and Data Science (ICSDS) in Nice, France."
 
 - month: "2024-11"
   text: "[Truncated, Not Forgotten — Handling Left Truncation in Time-to-Event Studies](https://evidence.nejm.org/doi/full/10.1056/EVIDe2400384) is published in *NEJM Evidence*."
@@ -81,26 +81,25 @@
   text: "[Detecting Univariate, Bivariate, and Overall Effects of Drug Mixtures using Bayesian Kernel Machine Regression](https://www.tandfonline.com/doi/full/10.1080/00952990.2024.2380463) is published in *The American Journal of Drug and Alcohol Abuse*. Led by Jemar Bather, and with Alex Bennet, Luther Elliott, and Melody Goodman."
 
 - month: "2024-07"
-  text: "**[\\[*WebENAR: Van Ryzin Award Highlights*\\]](https://www.enar.org/education/)** [Identifying Surrogate Markers in Real-world Comparative Effectiveness Research](https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9569) is published in *Statistics in Medicine.* Joint work with Xuan Wang and Tianxi Cai."
+  text: "[Identifying Surrogate Markers in Real-world Comparative Effectiveness Research](https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9569) is published in *Statistics in Medicine*. Joint work with Xuan Wang and Tianxi Cai. See also [WebENAR: Van Ryzin Award Highlights](https://www.enar.org/education/)."
 
 - month: "2024-05"
-  text: "[Multi-Source Conformal Inference Under Distribution Shift](https://proceedings.mlr.press/v235/liu24ag.html) has been accepted at *ICML 2024*! [\\[Code\\]](https://github.com/yiliu1998/Multi-Source-Conformal). Joint work with Yi Liu, Alex Levis, and Sharon-Lise Normand."
+  text: "[Multi-Source Conformal Inference Under Distribution Shift](https://proceedings.mlr.press/v235/liu24ag.html) has been accepted at *ICML 2024*! [Code](https://github.com/yiliu1998/Multi-Source-Conformal). Joint work with Yi Liu, Alex Levis, and Sharon-Lise Normand."
 
 - month: "2024-04"
   text: "[Privacy-Preserving, Communication-Efficient, and Target-Flexible Hospital Quality Measurement](https://projecteuclid.org/journals/annals-of-applied-statistics/volume-18/issue-2/Privacy-preserving-communication-efficient-and-target-flexible-hospital-quality-measurement/10.1214/23-AOAS1837.short) is published in the *Annals of Applied Statistics*. Joint work with Yige Li, Bijan Niknam, and Jose Zubizarreta."
 
 - month: "2024-01"
-  text: "Boston, MA."
+  text: "This spring I will teach HSCI 5151, Methods for Observational Studies 2, in Boston, MA."
 
 - month: "2023-12"
-  text: "I will present [Multiply Robust Federated Estimation of Targeted Average Treatment Effects](https://neurips.cc/virtual/2023/poster/71928) in New Orleans, LA. Joint work with Zhu Shen and Jose Zubizarreta."
+  text: "I will present [Multiply Robust Federated Estimation of Targeted Average Treatment Effects](https://neurips.cc/virtual/2023/poster/71928) at NeurIPS 2023 in New Orleans, LA. Joint work with Zhu Shen and Jose Zubizarreta."
 
 - month: "2023-07"
   text: "[Breaking Free from the Hazard Ratio: Embracing the Restricted Mean Survival Time in Clinical Trials](https://evidence.nejm.org/doi/abs/10.1056/EVIDe2300142) is published in *NEJM Evidence*."
 
 - month: "2023-05"
   text: |-
-    Boston, MA.
-    [On Causal Inference in Real World Settings](https://dash.harvard.edu/handle/1/37375748).
+    I defended my PhD dissertation, [On Causal Inference in Real World Settings](https://dash.harvard.edu/handle/1/37375748), at Harvard University in Boston, MA!
 
     - *Thank you to my committee: Tianxi Cai, Lorenzo Trippa, Rui Duan, and Sebastian Schneeweiss!*

@@ -15,7 +15,7 @@ tab: cv
 <h2 id="education">Education</h2>
 <p><strong>Harvard University</strong><br /> PhD in Biostatistics, 2023<br /> AM in Biostatistics, 2020<br /> Dissertation Advisors: <a href="https://hsph.harvard.edu/profile/tianxi-cai/">Tianxi Cai,</a> <a href="https://hsph.harvard.edu/profile/lorenzo-trippa/">Lorenzo Trippa</a> <br /> Dissertation Committee: <a href="https://sites.google.com/view/ruiduan/home?authuser=0">Rui Duan,</a> <a href="https://ogephd.hms.harvard.edu/people/sebastian-schneeweiss">Sebastian Schneeweiss</a></p>
 <p><strong>University of Cambridge</strong><br /> MPhil in Healthcare Operations, 2018<br /> Thesis Advisor: <a href="https://www.jbs.cam.ac.uk/faculty-research/faculty-a-z/stefan-scholtes/">Stefan Scholtes</a></p>
-<p><strong>Tsinghua University</strong><br /> MA in Global Affairs, 2017 <br /> Thesis Advisor: <a href="http://www.sem.tsinghua.edu.cn/en/powers">Michael Powers</a></p>
+<p><strong>Tsinghua University</strong><br /> MA in Global Affairs, 2017 <br /> Thesis Advisor: <a href="https://ideas.repec.org/e/ppo62.html">Michael Powers</a></p>
 <p><strong>University of North Carolina</strong><br /> BS in Public Health, Biostatistics, 2016 <br /> Thesis Advisor: <a href="https://sph.unc.edu/adv_profile/michael-hudgens-phd/">Michael Hudgens</a></p>
 <h2 id="service-current">Service (current)</h2>
 <p><strong>ASA Council of Sections Representative, Statistics in Epidemiology Section</strong>.<br /> (2026-2028).</p>

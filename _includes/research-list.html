@@ -11,7 +11,7 @@
 <h1>Publications by year</h1>
 <div class="tools">
   <a href="/publications/">← Back to Research</a>
-  <a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ">Google Scholar</a>
+  <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
 </div>
 <div class="jump">
 {% for year in years %}
@@ -27,7 +27,7 @@
 </ol>
 <div class="tools">
   <a href="/publications/all/">View all publications by year</a>
-  <a href="https://scholar.google.com/citations?user=iZnTmxMAAAAJ">Google Scholar</a>
+  <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
 </div>
 {% endif %}
 {% for group in groups %}

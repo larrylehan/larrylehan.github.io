@@ -10,7 +10,9 @@ tab: people
 {% assign groups = site.data.people | map: 'group' | uniq %}
 {% for group in groups %}
 <div class="group">
-<h2>{{ group | escape }}</h2>
+{% assign heading = group | slugify %}
+{% if group == 'Postdoctoral fellows' %}{% assign heading = 'postdocs' %}{% endif %}
+<h2 id="{{ heading }}-heading">{{ group | escape }}</h2>
 <div class="members">
 {% assign members = site.data.people | where: 'group', group %}
 {% for person in members %}
@@ -22,7 +24,9 @@ tab: people
 {% endif %}
 <div class="profile">
 <h3>{% if person.website and person.website != empty %}<a href="{{ person.website | escape }}">{{ person.name | escape }}</a>{% else %}{{ person.name | escape }}{% endif %}</h3>
-{% if person.role %}<div class="role">{{ person.role | escape }}</div>{% endif %}
+{% if person.role or person.dates %}
+<div class="role">{{ person.role | escape }}{% if person.role and person.dates %} · {% endif %}{{ person.dates | escape }}</div>
+{% endif %}
 {% if person.bio %}<p>{{ person.bio | escape }}</p>{% endif %}
 </div>
 </article>

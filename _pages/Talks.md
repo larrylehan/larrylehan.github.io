@@ -34,7 +34,7 @@ tab: talks
 {% if talk.location %}{{ talk.location | escape }}.{% endif %}
 {% if talk.title %}<br />{% if talk.prefix %}{{ talk.prefix | escape }} {% endif %}{% if talk.url %}<a href="{{ talk.url | escape }}">{% endif %}{{ talk.title | escape }}{% if talk.url %}</a>{% endif %}{% if talk.event %} at <a href="{{ talk.event_url | escape }}">{{ talk.event | escape }}</a>{% endif %}{% assign ending = talk.title | slice: -1 %}{% unless '.?!' contains ending %}.{% endunless %}{% endif %}
 {% if talk.extra_slides %}<a href="{{ talk.extra_slides | escape }}">[{{ talk.extra_slides_label | escape }}]</a>{% endif %}
-{% if talk.slides %}<a href="{{ talk.slides | escape }}">[Slides]</a>{% endif %}
+{% if talk.slides %}<a href="{{ talk.slides | escape }}">[{% if talk.extra_slides %}My slides{% else %}Slides{% endif %}]</a>{% endif %}
 {% if talk.video %}<a href="{{ talk.video | escape }}">[Video]</a>{% endif %}
 {% if talk.note %}<br /><em>{{ talk.note | escape }}</em>{% endif %}</p>
 {% endunless %}

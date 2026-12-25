@@ -206,7 +206,8 @@
 - month: "2024-08"
   venue: "JSM 2024"
   location: "Portland, OR"
-  title: "New methods for integrative and adaptive analysis"
+  prefix: "Presented in the session"
+  title: "“New methods for integrative and adaptive analysis”"
 
 - month: "2024-07"
   venue: "ICML 2024"
@@ -216,7 +217,7 @@
 
 - month: "2024-07"
   venue: "WebENAR: Van Ryzin Award Highlights"
-  venue_url: "https://www.enar.org/education/"
+  venue_url: "https://www.enar.org/past-webinars#Distinguished"
   title: "Identifying Surrogate Markers in Real-world Comparative Effectiveness Research"
   url: "https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9569"
 
